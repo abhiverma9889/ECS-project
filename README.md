@@ -13,3 +13,17 @@ This project demonstrates deploying a Dockerized Node.js app on **Amazon ECS (EC
 AWS ECS | EC2 | ECR | CloudWatch | Docker | Load Balancer
 
 ## 📦 Folder Structure
+
+## ⚙️ Deployment
+1. Build Docker image  
+2. Push to ECR  
+3. Deploy via ECS Service  
+4. Verify via Load Balancer DNS  
+
+## 📸 Proof of Deployment
+✅ ECS Deployment Successful (Screenshot below)
+
+![ECS Deployment Success](./screenshots/deployment-success.png)
+
+---
+Author: **Abhishek Verma**
